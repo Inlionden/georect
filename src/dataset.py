@@ -102,3 +102,5 @@ def get_data_loaders(data_root="/kaggle/input/whu-building-dataset/WHU", labeled
     val_ld   = DataLoader(val_ds, batch_size=batch_size, shuffle=False, **kw)
     test_ld  = DataLoader(test_ds, batch_size=batch_size, shuffle=False, **kw)
     return train_ld, val_ld, test_ld, val_ds, test_ds
+
+# auto-commit
