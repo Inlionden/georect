@@ -330,3 +330,5 @@ class EdgeUNetViT(nn.Module):
         mask_logits = self.decoder(rich_context, gated_edge)
 
         return mask_logits, gated_edge, gate_map
+
+# auto-commit
