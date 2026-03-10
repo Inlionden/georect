@@ -39,3 +39,5 @@ def compute_iou(pred_logits, mask, thr=0.5, eps=1e-6):
     inter = (p * mask).sum(dim=(1,2,3))
     union = ((p + mask) >= 1).float().sum(dim=(1,2,3))
     return ((inter + eps) / (union + eps)).mean().item()
+
+# auto-commit
