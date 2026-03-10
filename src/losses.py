@@ -37,3 +37,5 @@ def interior_loss(pred, mask):
 def erode_mask(mask, k=3):
     kern = torch.ones(1, 1, k, k, device=mask.device)
     return (F.conv2d(mask, kern, padding=k//2) == k*k).float()
+
+# auto-commit
