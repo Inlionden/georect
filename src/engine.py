@@ -336,3 +336,5 @@ def run_full_ablation(device, config, dirs, abl_configs, preemptive_epochs={}):
     }, os.path.join(dirs['figures'], "ablation_comparison.png"))
 
     return all_results
+
+# auto-commit
