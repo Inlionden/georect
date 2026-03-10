@@ -40,3 +40,5 @@ In this project, we utilize an **ablation-ready subset**:
 - **Native Resolution**: Unlike many ViT-based models that downsample to 224x224, GeoRectNet processes 512x512 images natively to preserve structural details.
 
 
+
+# auto-commit
